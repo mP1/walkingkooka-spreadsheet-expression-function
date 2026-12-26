@@ -61,7 +61,7 @@ final class SpreadsheetExpressionFunctionNumberColumnOrRow extends SpreadsheetEx
             case 1:
                 break;
             default:
-                throw new IllegalArgumentException("Expected only optional cell reference but got " + count);
+                throw new IllegalArgumentException("Invalid parameter count " + count + ", expected only optional cell");
         }
 
         final SpreadsheetCellReference reference = REFERENCE_OPTIONAL.get(parameters, 0)
