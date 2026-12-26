@@ -74,7 +74,7 @@ final class SpreadsheetExpressionFunctionAddress extends SpreadsheetExpressionFu
                 a1Style = A1_STYLE.getOrFail(parameters, 3);
                 break;
             default:
-                throw new IllegalArgumentException("Expected " + ROW_NUM + ", " + COLUMN_NUM + ", " + ABS_NUM + ", " + A1_STYLE + " but got " + count);
+                throw new IllegalArgumentException("Invalid parameter count " + count + ", expected " + ROW_NUM + ", " + COLUMN_NUM + ", " + ABS_NUM + ", " + A1_STYLE);
         }
 
         final SpreadsheetReferenceKind rowKind;
