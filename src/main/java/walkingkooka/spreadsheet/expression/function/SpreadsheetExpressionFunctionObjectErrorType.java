@@ -65,8 +65,7 @@ final class SpreadsheetExpressionFunctionObjectErrorType extends SpreadsheetExpr
 
     static SpreadsheetError na(final Object value) {
         return SpreadsheetErrorKind.NA.setMessage(
-            "Expected error got: " +
-                CharSequences.quoteIfChars(value)
+            "Invalid value " + CharSequences.quoteIfChars(value) + ", expected error"
         );
     }
 
