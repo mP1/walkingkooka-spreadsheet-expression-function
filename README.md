@@ -105,7 +105,7 @@ found in Sheets or Excel and may be used to interact with features not found in 
 - [decimal](https://github.com/mP1/walkingkooka-tree-expression-function-number/blob/master/src/main/java/walkingkooka/tree/expression/function/number/NumberExpressionFunctionDecimal.java)
 - [degrees](https://github.com/mP1/walkingkooka-tree-expression-function-number-trigonometry/blob/master/src/main/java/walkingkooka/tree/expression/function/number/trigonometry/NumberExpressionFunction.java)
 - [deleteSpreadsheetMetadata](https://github.com/mP1/walkingkooka-spreadsheet-expression-function/blob/master/src/main/java/walkingkooka/spreadsheet/expression/function/SpreadsheetExpressionFunctionSpreadsheetMetadataDelete.java)
-- [deleteStorage](https://github.com/mP1/walkingkooka-storage-expression-function/blob/master/src/main/java/walkingkooka/storage/expression/function/StorageExpressionFunctionDelete.java)
+- [deleteStorage](https://github.com/mP1/walkingkooka-storage-expression-function/blob/master/src/main/java/walkingkooka/storage/expression/function/StorageExpressionFunctionDeleteStorage.java)
 - [delta](https://github.com/mP1/walkingkooka-tree-expression-function-engineering/blob/master/src/main/java/walkingkooka/tree/expression/function/engineering/BooleanExpressionFunctionDelta.java)
 - [dollar](https://github.com/mP1/walkingkooka-spreadsheet-expression-function/blob/master/src/main/java/walkingkooka/spreadsheet/expression/function/SpreadsheetExpressionFunctionStringDollar.java)
 - [e](https://github.com/mP1/walkingkooka-tree-expression-function-number/blob/master/src/main/java/walkingkooka/tree/expression/function/number/NumberExpressionFunctionConstants.java)
