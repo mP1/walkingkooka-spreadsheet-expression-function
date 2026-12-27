@@ -2359,6 +2359,13 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     }
 
     /**
+     * {@see SpreadsheetExpressionFunctionNumberIfs#sumIfs}
+     */
+    public static ExpressionFunction<ExpressionNumber, SpreadsheetExpressionEvaluationContext> sumIfs() {
+        return SpreadsheetExpressionFunctionNumberIfs.sumIfs();
+    }
+
+    /**
      * {@see BooleanExpressionFunctions#switchFunction}
      */
     public static ExpressionFunction<Object, SpreadsheetExpressionEvaluationContext> switchFunction() {

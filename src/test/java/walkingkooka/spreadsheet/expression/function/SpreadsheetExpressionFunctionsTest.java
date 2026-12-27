@@ -3533,8 +3533,8 @@ public final class SpreadsheetExpressionFunctionsTest implements PublicStaticHel
                 "  \"formattingConverter\": \"collection(null-to-number, simple, text, number, date-time, value, boolean, error-throwing, color, expression, environment, locale, plugins, properties, spreadsheet-metadata, style, text-node, template, net, optional-to, collection-to)\",\n" +
                 "  \"formHandlers\": \"\",\n" +
                 "  \"formulaConverter\": \"collection(null-to-number, simple, boolean, number, date-time, environment, locale, value, color, expression, currency, logging, plugins, properties, spreadsheet-metadata, storage, style, text-node, template, net, binary, text, json, optional-to, collection-to, error-throwing)\",\n" +
-                "  \"formulaFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
-                "  \"functions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
+                "  \"formulaFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
+                "  \"functions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
                 "  \"importers\": \"\",\n" +
                 "  \"locale\": \"en-AU\",\n" +
                 "  \"numberFormatter\": \"number #.###\",\n" +
@@ -3543,7 +3543,7 @@ public final class SpreadsheetExpressionFunctionsTest implements PublicStaticHel
                 "  \"precision\": 7,\n" +
                 "  \"roundingMode\": \"HALF_UP\",\n" +
                 "  \"scriptingConverter\": \"collection(null-to-number, simple, boolean, number, date-time, environment, locale, value, color, expression, currency, logging, plugins, properties, spreadsheet-metadata, storage, style, text-node, template, net, binary, text, json, optional-to, collection-to, error-throwing)\",\n" +
-                "  \"scriptingFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
+                "  \"scriptingFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\n" +
                 "  \"spreadsheetName\": \"SpreadsheetName456\",\n" +
                 "  \"style\": \"height: 50px; width: 50px\",\n" +
                 "  \"textFormatter\": \"text @@\",\n" +
@@ -3657,8 +3657,8 @@ public final class SpreadsheetExpressionFunctionsTest implements PublicStaticHel
                 "  \"formattingConverter\": \"collection(null-to-number, simple, text, number, date-time, value, boolean, error-throwing, color, expression, environment, locale, plugins, properties, spreadsheet-metadata, style, text-node, template, net, optional-to, collection-to)\",\r\n" +
                 "  \"formHandlers\": \"\",\r\n" +
                 "  \"formulaConverter\": \"collection(null-to-number, simple, boolean, number, date-time, environment, locale, value, color, expression, currency, logging, plugins, properties, spreadsheet-metadata, storage, style, text-node, template, net, binary, text, json, optional-to, collection-to, error-throwing)\",\r\n" +
-                "  \"formulaFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
-                "  \"functions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
+                "  \"formulaFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
+                "  \"functions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
                 "  \"importers\": \"\",\r\n" +
                 "  \"locale\": \"en-AU\",\r\n" +
                 "  \"numberFormatter\": \"number #.###\",\r\n" +
@@ -3667,7 +3667,7 @@ public final class SpreadsheetExpressionFunctionsTest implements PublicStaticHel
                 "  \"precision\": 7,\r\n" +
                 "  \"roundingMode\": \"HALF_UP\",\r\n" +
                 "  \"scriptingConverter\": \"collection(null-to-number, simple, boolean, number, date-time, environment, locale, value, color, expression, currency, logging, plugins, properties, spreadsheet-metadata, storage, style, text-node, template, net, binary, text, json, optional-to, collection-to, error-throwing)\",\r\n" +
-                "  \"scriptingFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
+                "  \"scriptingFunctions\": \"@abs, acos, address, and, asin, atan, average, averageIf, badge, base, bin2dec, bin2hex, bin2oct, bitand, bitor, bitxor, border, ceil, cell, cellCurrency, cellDateTimeSymbols, cellDecimalNumberSymbols, cellFormatter, cellFormula, cellLocale, cellOutput, cellParser, cellStyle, cellValidator, cellValue, cellValueType, char, choose, clean, code, color, column, columns, concat, cos, cosh, count, countA, countBlank, countIf, createSpreadsheetMetadata, currency, currencyCode, currencyValue, date, day, days, debug, dec2bin, dec2hex, dec2oct, decimal, degrees, deleteSpreadsheetMetadata, deleteStorage, delta, dollar, e, emailAddress, error, eval, even, exact, exit, exp, false, fileStorage, find, fixed, flag, floor, formatValue, formulatext, getAlpha, getBlue, getCharset, getCurrency, getCurrentWorkingDirectory, getDateTimeSymbols, getDecimalNumberSymbols, getEnv, getFormatter, getFormatValue, getFormulaText, getGreen, getHomeDirectory, getHost, getIndentation, getLineEnding, getLocale, getParser, getRed, getSpreadsheetMetadataValue, getStyle, getTextNode, getTimeOffset, getUser, getValidator, getValue, hex2bin, hex2dec, hex2oct, hour, hyperlink, if, ifs, image, indirect, int, invertColor, isBlank, isDate, isErr, isError, isEven, isFormula, isLogical, isNa, isNonText, isNull, isNumber, isOdd, isoweeknum, isRef, isText, json, jsonPointer, jsonPointerEval, jsonSelector, jsonSelectorEval, jsonText, lambda, left, len, let, list, listNonNull, listStorage, ln, loadSpreadsheetMetadata, locale, localeLanguageTag, log, log10, logError, loggingLevel, logInfo, logMessage, logWarn, lower, margin, max, maxIf, memoryStorage, mergeStyle, mid, min, minIf, minute, mixColor, mod, month, mountPoints, mountStorage, nextEmptyColumn, nextEmptyRow, not, now, null, numberValue, oct2bin, oct2dec, oct2hex, odd, offset, or, padding, pi, print, printEnv, println, product, proper, quotient, radians, rand, randBetween, readLine, readStorage, readStorageText, removeEnv, removeSpreadsheetMetadataValue, replace, rept, right, roman, round, roundDown, roundUp, row, rows, runScript, saveSpreadsheetMetadata, search, second, setAlpha, setBlue, setCharset, setCurrency, setCurrentWorkingDirectory, setEnv, setGreen, setHomeDirectory, setHost, setIndentation, setLineEnding, setLocale, setRed, setSpreadsheetMetadataValue, setStyle, setText, setTimeOffset, setUser, shell, sign, sin, sinh, spreadsheetUrl, sqrt, style, styledText, styleGet, styleRemove, styleRemoveIf, styleReplaceIf, styleSet, substitute, sum, sumIf, sumIfs, switch, t, tan, tanh, template, text, textJoin, textMatch, time, today, toGray, toHslColor, toHsvColor, toRgbColor, toRgbHexString, toWebColorName, treeText, trim, true, trunc, type, unichar, unicode, unmountStorage, upper, url, validationChoiceList, validationError, validationErrorIf, validationValue, value, valueType, weekday, weeknum, writeStorage, writeStorageText, xor, year\",\r\n" +
                 "  \"spreadsheetName\": \"SpreadsheetName456\",\r\n" +
                 "  \"style\": \"height: 50px; width: 50px\",\r\n" +
                 "  \"textFormatter\": \"text @@\",\r\n" +
@@ -4840,6 +4840,198 @@ public final class SpreadsheetExpressionFunctionsTest implements PublicStaticHel
                 "A4", "=\"400\"" // string with number converted
             ),
             EXPRESSION_NUMBER_KIND.create(600)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsScalarMatched() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(123, \"apple\", \"apple\")",
+            EXPRESSION_NUMBER_KIND.create(123)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsScalarNotMatched() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(123, \"apple\", \"orange\")",
+            EXPRESSION_NUMBER_KIND.zero()
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsSingleCriteria() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(B2:B5, A2:A5, \"apple\")",
+            Map.ofEntries(
+                Map.entry("A2", "=\"Apple\""),
+                Map.entry("B2", "=10"),
+                Map.entry("A3", "=\"orange\""),
+                Map.entry("B3", "=20"),
+                Map.entry("A4", "=\"apple\""),
+                Map.entry("B4", "=30"),
+                Map.entry("A5", "=\"pear\""),
+                Map.entry("B5", "=40")
+            ),
+            EXPRESSION_NUMBER_KIND.create(40)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsMultipleCriteria() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(C2:C6, A2:A6, \"a*\", B2:B6, \">10\")",
+            Map.ofEntries(
+                Map.entry("A2", "=\"apple\""),
+                Map.entry("B2", "=5"),
+                Map.entry("C2", "=100"),
+                Map.entry("A3", "=\"apricot\""),
+                Map.entry("B3", "=15"),
+                Map.entry("C3", "=200"),
+                Map.entry("A4", "=\"banana\""),
+                Map.entry("B4", "=25"),
+                Map.entry("C4", "=300"),
+                Map.entry("A5", "=\"Avocado\""),
+                Map.entry("B5", "=30"),
+                Map.entry("C5", "=400"),
+                Map.entry("A6", "=\"apple\""),
+                Map.entry("B6", "=10"),
+                Map.entry("C6", "=500")
+            ),
+            EXPRESSION_NUMBER_KIND.create(600)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsCriteriaFromCellReferences() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(C2:C5, A2:A5, D2, B2:B5, E2)",
+            Map.ofEntries(
+                Map.entry("A2", "=\"east\""),
+                Map.entry("B2", "=100"),
+                Map.entry("C2", "=10"),
+                Map.entry("A3", "=\"west\""),
+                Map.entry("B3", "=200"),
+                Map.entry("C3", "=20"),
+                Map.entry("A4", "=\"east\""),
+                Map.entry("B4", "=250"),
+                Map.entry("C4", "=30"),
+                Map.entry("A5", "=\"east\""),
+                Map.entry("B5", "=50"),
+                Map.entry("C5", "=40"),
+                Map.entry("D2", "=\"east\""),
+                Map.entry("E2", "=\">=100\"")
+            ),
+            EXPRESSION_NUMBER_KIND.create(40)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsTwoDimensionalRanges() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(A2:B3, C2:D3, \">5\")",
+            Map.ofEntries(
+                Map.entry("A2", "=1"),
+                Map.entry("B2", "=20"),
+                Map.entry("A3", "=300"),
+                Map.entry("B3", "=4000"),
+                Map.entry("C2", "=1"),
+                Map.entry("D2", "=10"),
+                Map.entry("C3", "=6"),
+                Map.entry("D3", "=2")
+            ),
+            EXPRESSION_NUMBER_KIND.create(320)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsIgnoresNonNumericAndBlankInSumRange() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(B2:B6, A2:A6, \"yes\")",
+            Map.ofEntries(
+                Map.entry("A2", "=\"yes\""),
+                Map.entry("B2", "=10"),
+                Map.entry("A3", "=\"yes\""),
+                Map.entry("B3", "=\"text\""),
+                Map.entry("A4", "=\"yes\""),
+                Map.entry("A5", "=\"yes\""),
+                Map.entry("B5", "=true()"),
+                Map.entry("A6", "=\"yes\""),
+                Map.entry("B6", "=25")
+            ),
+            EXPRESSION_NUMBER_KIND.create(35)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsNoMatchReturnsZero() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(B2:B4, A2:A4, \"none\")",
+            Maps.of(
+                "A2", "=\"a\"",
+                "B2", "=10",
+                "A3", "=\"b\"",
+                "B3", "=20",
+                "A4", "=\"c\"",
+                "B4", "=30"
+            ),
+            EXPRESSION_NUMBER_KIND.zero()
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsRangeLengthMismatchFails() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(A2:A4, B2:B3, 1)",
+            SpreadsheetErrorKind.VALUE.setMessage("Criteria range 1 length 2 != 3")
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsRangeShapeMismatchFails() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(A2:B4, C2:E3, \">0\")",
+            SpreadsheetErrorKind.VALUE.setMessage("Criteria range 1 shape 3x2 != 2x3")
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsMissingCriteriaFails() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(A2:A4, B2:B4, 1, C2:C4)",
+            SpreadsheetErrorKind.VALUE.setMessage("sumIfs: Missing parameter(s): criteria-2")
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsErrorInUnmatchedRowIgnored() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(B2:B4, A2:A4, \"ok\")",
+            Maps.of(
+                "A2", "=\"ok\"",
+                "B2", "=10",
+                "A3", "=\"skip\"",
+                "B3", "=1/0",
+                "A4", "=\"ok\"",
+                "B4", "=30"
+            ),
+            EXPRESSION_NUMBER_KIND.create(40)
+        );
+    }
+
+    @Test
+    public void testEvaluateSumIfsErrorInMatchedRowPropagated() {
+        this.evaluateAndValueCheck(
+            "=sumIfs(B2:B4, A2:A4, \"ok\")",
+            Maps.of(
+                "A2", "=\"ok\"",
+                "B2", "=10",
+                "A3", "=\"ok\"",
+                "B3", "=1/0",
+                "A4", "=\"skip\"",
+                "B4", "=30"
+            ),
+            SpreadsheetErrorKind.DIV0.setMessage("Division by zero")
         );
     }
 
