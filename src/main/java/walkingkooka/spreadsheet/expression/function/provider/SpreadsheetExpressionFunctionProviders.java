@@ -404,6 +404,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.setStyle(),
                         SpreadsheetExpressionFunctions.setText(),
                         SpreadsheetExpressionFunctions.setTimeOffset(),
+                        SpreadsheetExpressionFunctions.setUser(),
                         SpreadsheetExpressionFunctions.shell(),
                         SpreadsheetExpressionFunctions.sign(),
                         SpreadsheetExpressionFunctions.sin(),
