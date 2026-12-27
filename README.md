@@ -43,7 +43,7 @@ Google Sheets and Microsoft Excel have over 500 functions.
 - [Official Google sheets functions (513)](https://support.google.com/docs/table/25273?hl=en)
 - [Official Microsoft Excel functions](https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188)
 
-The list below (with 281) is incomplete and constantly being updated as new functions are added. A small number are not
+The list below (with 282) is incomplete and constantly being updated as new functions are added. A small number are not
 found in Sheets or Excel and may be used to interact with features not found in those two platforms.
 
 - [abs](https://github.com/mP1/walkingkooka-tree-expression-function-number/blob/master/src/main/java/walkingkooka/tree/expression/function/number/NumberExpressionFunctionUnary.java)
@@ -273,6 +273,7 @@ found in Sheets or Excel and may be used to interact with features not found in 
 - [setStyle](https://github.com/mP1/walkingkooka-tree-text/blob/master/src/main/java/walkingkooka/tree/text/expression/function/TreeTextExpressionFunctionSetStyle.java)
 - [setText](https://github.com/mP1/walkingkooka-tree-text/blob/master/src/main/java/walkingkooka/tree/text/expression/function/TreeTextExpressionFunctionSetText.java)
 - [setTimeOffset](https://github.com/mP1/walkingkooka-environment-expression-function/tree/master/src/main/java/walkingkooka/environment/expression/function/EnvironmentExpressionFunctionSetTimeOffset.java)
+- [setUser](https://github.com/mP1/walkingkooka-environment-expression-function/tree/master/src/main/java/walkingkooka/environment/expression/function/EnvironmentExpressionFunctionSetUser.java)
 - [shell](https://github.com/mP1/walkingkooka-terminal/tree/master/src/main/java/walkingkooka/terminal/expression/function/TerminalExpressionFunctionShell.java)
 - [sign](https://github.com/mP1/walkingkooka-tree-expression-function-number/blob/master/src/main/java/walkingkooka/tree/expression/function/number/NumberExpressionFunctionUnary.java)
 - [sin](https://github.com/mP1/walkingkooka-tree-expression-function-number-trigonometry/blob/master/src/main/java/walkingkooka/tree/expression/function/number/trigonometry/NumberExpressionFunction.java)

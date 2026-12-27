@@ -2208,6 +2208,15 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
             EnvironmentExpressionFunctions.setTimeOffset()
         );
     }
+
+    /**
+     * {@see EnvironmentExpressionFunctions#setUser}
+     */
+    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> setUser() {
+        return fixName(
+            EnvironmentExpressionFunctions.setUser()
+        );
+    }
     
     /**
      * {@see TerminalExpressionFunctions#shell}
