@@ -443,7 +443,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.type(),
                         SpreadsheetExpressionFunctions.unichar(),
                         SpreadsheetExpressionFunctions.unicode(),
-                        SpreadsheetExpressionFunctions.unmount(),
+                        SpreadsheetExpressionFunctions.unmountStorage(),
                         SpreadsheetExpressionFunctions.upper(),
                         SpreadsheetExpressionFunctions.url(),
                         SpreadsheetExpressionFunctions.validationChoiceList(),

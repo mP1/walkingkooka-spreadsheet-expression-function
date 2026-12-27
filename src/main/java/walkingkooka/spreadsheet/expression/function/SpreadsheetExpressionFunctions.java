@@ -2557,14 +2557,13 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     /**
      * {@see StorageExpressionFunctionUnmount}
      */
-    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> unmount() {
+    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> unmountStorage() {
         return UNMOUNT;
     }
 
-    private final static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> UNMOUNT = StorageExpressionFunctions.<SpreadsheetExpressionEvaluationContext>unmountStorage()
-        .setName(
-            functionName("unmount")
-        );
+    private final static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> UNMOUNT = fixName(
+        StorageExpressionFunctions.unmountStorage()
+    );
 
     /**
      * {@see StringExpressionFunctions#upper}
