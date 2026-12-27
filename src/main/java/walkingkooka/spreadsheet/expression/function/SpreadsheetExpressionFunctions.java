@@ -2023,19 +2023,19 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     }
 
     /**
+     * {@see StorageExpressionFunctions#runScript}
+     */
+    public static ExpressionFunction<Object, SpreadsheetExpressionEvaluationContext> runScript() {
+        return fixName(
+            StorageExpressionFunctions.runScript()
+        );
+    }
+
+    /**
      * {@see SpreadsheetExpressionFunctionSpreadsheetMetadataSave}
      */
     public static ExpressionFunction<SpreadsheetMetadata, SpreadsheetExpressionEvaluationContext> saveSpreadsheetMetadata() {
         return SpreadsheetExpressionFunctionSpreadsheetMetadataSave.INSTANCE;
-    }
-
-    /**
-     * {@see StorageExpressionFunctions#script}
-     */
-    public static ExpressionFunction<Object, SpreadsheetExpressionEvaluationContext> script() {
-        return fixName(
-            StorageExpressionFunctions.script()
-        );
     }
 
     /**
