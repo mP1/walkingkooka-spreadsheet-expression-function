@@ -1679,14 +1679,13 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     /**
      * {@see StorageExpressionFunctionMount}
      */
-    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> mount() {
+    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> mountStorage() {
         return MOUNT;
     }
 
-    private final static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> MOUNT = StorageExpressionFunctions.<SpreadsheetExpressionEvaluationContext>mountStorage()
-        .setName(
-            functionName("mount")
-        );
+    private final static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> MOUNT = fixName(
+        StorageExpressionFunctions.mountStorage()
+    );
 
     /**
      * {@see StorageExpressionFunctionMountPoints}
