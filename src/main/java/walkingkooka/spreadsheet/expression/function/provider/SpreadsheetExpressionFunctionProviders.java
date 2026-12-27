@@ -344,7 +344,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.mixColor(),
                         SpreadsheetExpressionFunctions.mod(),
                         SpreadsheetExpressionFunctions.month(),
-                        SpreadsheetExpressionFunctions.mount(),
+                        SpreadsheetExpressionFunctions.mountStorage(),
                         SpreadsheetExpressionFunctions.mountPoints(),
                         SpreadsheetExpressionFunctions.nextEmptyColumn(),
                         SpreadsheetExpressionFunctions.nextEmptyRow(),
