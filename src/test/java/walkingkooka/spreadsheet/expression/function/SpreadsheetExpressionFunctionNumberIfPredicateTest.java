@@ -250,6 +250,94 @@ public final class SpreadsheetExpressionFunctionNumberIfPredicateTest implements
         );
     }
 
+    @Test
+    public void testWildcardCaseInsensitive() {
+        this.testTrue(
+            "Apple",
+            "a*"
+        );
+    }
+
+    @Test
+    public void testNotEqualsText() {
+        this.testTrue(
+            "orange",
+            "<>apple"
+        );
+    }
+
+    @Test
+    public void testNotEqualsTextSame() {
+        this.testFalse(
+            "Apple",
+            "<>apple"
+        );
+    }
+
+    @Test
+    public void testNotEqualsWildcard() {
+        this.testFalse(
+            "apricot",
+            "<>a*"
+        );
+    }
+
+    @Test
+    public void testEqualsTextOperator() {
+        this.testTrue(
+            "Apple",
+            "=apple"
+        );
+    }
+
+    @Test
+    public void testNullWithGreaterThanReturnsFalse() {
+        this.testFalse(
+            (Object) null,
+            "<10"
+        );
+    }
+
+    @Test
+    public void testNullWithNotEqualsReturnsTrue() {
+        this.testTrue(
+            (Object) null,
+            "<>10"
+        );
+    }
+
+    @Test
+    public void testNonNumericTextWithGreaterThanReturnsFalse() {
+        this.testFalse(
+            "hello",
+            ">10"
+        );
+    }
+
+    @Test
+    public void testEmptyCriteriaMatchesNull() {
+        this.testTrue(
+            (Object) null,
+            ""
+        );
+    }
+
+    @Test
+    public void testNotEmptyCriteriaMatchesNonNull() {
+        this.testTrue(
+            "abc",
+            "<>"
+        );
+    }
+
+    @Test
+    public void testNotEmptyCriteriaDoesNotMatchNull() {
+        this.testFalse(
+            (Object) null,
+            "<>"
+        );
+    }
+
     private void testTrue(final Object value,
                           final Object condition) {
         this.testTrue(

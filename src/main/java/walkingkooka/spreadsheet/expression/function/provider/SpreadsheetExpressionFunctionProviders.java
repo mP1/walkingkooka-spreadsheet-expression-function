@@ -421,6 +421,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.substitute(),
                         SpreadsheetExpressionFunctions.sum(),
                         SpreadsheetExpressionFunctions.sumIf(),
+                        SpreadsheetExpressionFunctions.sumIfs(),
                         SpreadsheetExpressionFunctions.switchFunction(),
                         SpreadsheetExpressionFunctions.t(),
                         SpreadsheetExpressionFunctions.tan(),
