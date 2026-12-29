@@ -400,6 +400,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.setLineEnding(),
                         SpreadsheetExpressionFunctions.setLocale(),
                         SpreadsheetExpressionFunctions.setRed(),
+                        SpreadsheetExpressionFunctions.setSpreadsheetId(),
                         SpreadsheetExpressionFunctions.setSpreadsheetMetadataValue(),
                         SpreadsheetExpressionFunctions.setStyle(),
                         SpreadsheetExpressionFunctions.setText(),
