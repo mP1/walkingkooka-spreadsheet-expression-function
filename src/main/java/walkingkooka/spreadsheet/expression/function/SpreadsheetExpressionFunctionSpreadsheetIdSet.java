@@ -29,14 +29,14 @@ import java.util.List;
 /**
  * Setter that updates the environment value {@link walkingkooka.spreadsheet.environment.SpreadsheetEnvironmentContext#SPREADSHEET_ID}.
  */
-final class SpreadsheetExpressionFunctionSetSpreadsheetId extends SpreadsheetExpressionFunction<Void> {
+final class SpreadsheetExpressionFunctionSpreadsheetIdSet extends SpreadsheetExpressionFunction<Void> {
 
     /**
      * Singleton
      */
-    final static SpreadsheetExpressionFunctionSetSpreadsheetId INSTANCE = new SpreadsheetExpressionFunctionSetSpreadsheetId();
+    final static SpreadsheetExpressionFunctionSpreadsheetIdSet INSTANCE = new SpreadsheetExpressionFunctionSpreadsheetIdSet();
 
-    private SpreadsheetExpressionFunctionSetSpreadsheetId() {
+    private SpreadsheetExpressionFunctionSpreadsheetIdSet() {
         super("setSpreadsheetId");
     }
 
