@@ -2176,10 +2176,10 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     }
 
     /**
-     * {@see SpreadsheetExpressionFunctionSetSpreadsheetId}
+     * {@see SpreadsheetExpressionFunctionSpreadsheetIdSet}
      */
     public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> setSpreadsheetId() {
-        return SpreadsheetExpressionFunctionSetSpreadsheetId.INSTANCE;
+        return SpreadsheetExpressionFunctionSpreadsheetIdSet.INSTANCE;
     }
 
     /**

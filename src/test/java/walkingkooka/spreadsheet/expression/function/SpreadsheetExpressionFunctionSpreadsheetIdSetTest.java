@@ -29,7 +29,7 @@ import walkingkooka.spreadsheet.meta.SpreadsheetId;
 import java.util.Objects;
 import java.util.Optional;
 
-public final class SpreadsheetExpressionFunctionSetSpreadsheetIdTest extends SpreadsheetExpressionFunctionTestCase<SpreadsheetExpressionFunctionSetSpreadsheetId, Void>
+public final class SpreadsheetExpressionFunctionSpreadsheetIdSetTest extends SpreadsheetExpressionFunctionTestCase<SpreadsheetExpressionFunctionSpreadsheetIdSet, Void>
     implements HasSpreadsheetIdTesting {
 
     @Test
@@ -74,8 +74,8 @@ public final class SpreadsheetExpressionFunctionSetSpreadsheetIdTest extends Spr
     }
 
     @Override
-    public SpreadsheetExpressionFunctionSetSpreadsheetId createBiFunction() {
-        return SpreadsheetExpressionFunctionSetSpreadsheetId.INSTANCE;
+    public SpreadsheetExpressionFunctionSpreadsheetIdSet createBiFunction() {
+        return SpreadsheetExpressionFunctionSpreadsheetIdSet.INSTANCE;
     }
 
     @Override
@@ -114,7 +114,7 @@ public final class SpreadsheetExpressionFunctionSetSpreadsheetIdTest extends Spr
     // class............................................................................................................
 
     @Override
-    public Class<SpreadsheetExpressionFunctionSetSpreadsheetId> type() {
-        return SpreadsheetExpressionFunctionSetSpreadsheetId.class;
+    public Class<SpreadsheetExpressionFunctionSpreadsheetIdSet> type() {
+        return SpreadsheetExpressionFunctionSpreadsheetIdSet.class;
     }
 }
