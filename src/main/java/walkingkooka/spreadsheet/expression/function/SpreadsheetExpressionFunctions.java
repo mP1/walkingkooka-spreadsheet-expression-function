@@ -2176,6 +2176,13 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
     }
 
     /**
+     * {@see SpreadsheetExpressionFunctionSetSpreadsheetId}
+     */
+    public static ExpressionFunction<Void, SpreadsheetExpressionEvaluationContext> setSpreadsheetId() {
+        return SpreadsheetExpressionFunctionSetSpreadsheetId.INSTANCE;
+    }
+
+    /**
      * {@see SpreadsheetExpressionFunctionSpreadsheetMetadataValueSet}
      */
     public static ExpressionFunction<SpreadsheetMetadata, SpreadsheetExpressionEvaluationContext> setSpreadsheetMetadataValue() {
