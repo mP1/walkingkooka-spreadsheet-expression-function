@@ -274,6 +274,7 @@ public final class SpreadsheetExpressionFunctionProviders extends SpreadsheetExp
                         SpreadsheetExpressionFunctions.getLocale(),
                         SpreadsheetExpressionFunctions.getParser(),
                         SpreadsheetExpressionFunctions.getRed(),
+                        SpreadsheetExpressionFunctions.getSpreadsheetId(),
                         SpreadsheetExpressionFunctions.getSpreadsheetMetadataValue(),
                         SpreadsheetExpressionFunctions.getStyle(),
                         SpreadsheetExpressionFunctions.getTextNode(),

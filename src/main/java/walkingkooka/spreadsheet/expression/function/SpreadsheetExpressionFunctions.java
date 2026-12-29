@@ -45,6 +45,7 @@ import walkingkooka.reflect.PublicStaticHelper;
 import walkingkooka.spreadsheet.expression.SpreadsheetExpressionEvaluationContext;
 import walkingkooka.spreadsheet.format.provider.SpreadsheetFormatterSelector;
 import walkingkooka.spreadsheet.formula.SpreadsheetFormula;
+import walkingkooka.spreadsheet.meta.SpreadsheetId;
 import walkingkooka.spreadsheet.meta.SpreadsheetMetadata;
 import walkingkooka.spreadsheet.parser.provider.SpreadsheetParserSelector;
 import walkingkooka.spreadsheet.reference.SpreadsheetCellReference;
@@ -1054,6 +1055,13 @@ public final class SpreadsheetExpressionFunctions implements PublicStaticHelper 
         return fixName(
             ColorExpressionFunctions.getRed()
         );
+    }
+
+    /**
+     * {@see SpreadsheetExpressionFunctionSpreadsheetIdGet}
+     */
+    public static ExpressionFunction<SpreadsheetId, SpreadsheetExpressionEvaluationContext> getSpreadsheetId() {
+        return SpreadsheetExpressionFunctionSpreadsheetIdGet.INSTANCE;
     }
 
     /**
